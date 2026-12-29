@@ -1,0 +1,7 @@
+name: kino-webvtt
+version: 0.1.0
+description: Pure-Crystal WebVTT (.vtt) subtitle parser, writer, and MP4 wvtt sample decoder
+crystal: ">= 1.19.1"
+license: MIT
+authors:
+  - Stephen Belanger <admin@stephenbelanger.com>
